@@ -1,16 +1,16 @@
 <div align="center">
-  <img alt="Wesley Fioreze - MSc. in Technological Innovation, Cybersecurity, Blockchain and Applied AI" src="https://capsule-render.vercel.app/api?type=rect&color=0:8A2387,50:E94057,100:F27121&height=180&section=header&text=WESLEY%20FIOREZE&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=MSc.%20in%20Technological%20Innovation%20%7C%20Cybersecurity%20%7C%20Blockchain%20%7C%20Applied%20AI&descSize=18&descAlignY=65"/>
+  <img alt="Wesley Fioreze - MSc. in Technological Innovation, Cybersecurity, Blockchain and Applied AI" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:0B2E6F,100:1F6FEB&height=180&section=header&text=WESLEY%20FIOREZE&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=MSc.%20in%20Technological%20Innovation%20%7C%20Cybersecurity%20%7C%20Blockchain%20%7C%20Applied%20AI&descSize=18&descAlignY=65"/>
 </div>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=22&pause=1000&color=E94057&center=true&vCenter=true&width=800&lines=Professor+at+SENAI+Technology+College;Cybersecurity+Coach+%7C+Sao+Paulo+Skills+Gold+2024+%26+2026;Blockchain%2C+IIoT+%26+Data+Privacy+Researcher;Accountability+for+AI+Agents+(MCP+%2B+A2A)" alt="Professor, cybersecurity coach and researcher" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=22&pause=1000&color=1F6FEB&center=true&vCenter=true&width=800&lines=University+Professor+at+SENAI+Technology+College;Cybersecurity+Trainer+%7C+Sao+Paulo+Skills+Gold+2024+%26+2026;Blockchain%2C+IIoT+%26+Data+Privacy+Researcher;Accountability+for+AI+Agents+(MCP+%2B+A2A)" alt="University professor, cybersecurity trainer and researcher" />
   </a>
 </div>
 
 <div align="center">
   <h3>About Me</h3>
-  <p>I am a professor at SENAI Technology College (Taubaté, Brazil), holding an MSc. in Technological Innovation from UNIFESP. I research how organizations that do not fully trust each other can share data and delegate actions safely, combining blockchain, attribute-based encryption and, more recently, AI agents. I also coach the SENAI Taubaté cybersecurity team, São Paulo state champion in 2024 and 2026.</p>
+  <p>I am a university professor at SENAI Technology College (Taubaté, Brazil), holding an MSc. in Technological Innovation from UNIFESP. I research how organizations that do not fully trust each other can share data and delegate actions safely, combining blockchain, attribute-based encryption and, more recently, AI agents. I also train the SENAI Taubaté cybersecurity team, São Paulo state champion in 2024 and 2026.</p>
   <a href="https://www.linkedin.com/in/wesley-fioreze/">
     <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" />
   </a>
@@ -70,10 +70,10 @@
 
 <div align="center">
   <h3>Awards & Recognition</h3>
-  <img alt="Sao Paulo Skills 2026, gold, team coach" src="https://img.shields.io/badge/S%C3%A3o_Paulo_Skills_2026-GOLD_%7C_TEAM_COACH-ffd700?style=for-the-badge" />
-  <img alt="Sao Paulo Skills 2024, gold, team coach" src="https://img.shields.io/badge/S%C3%A3o_Paulo_Skills_2024-GOLD_%7C_TEAM_COACH-ffd700?style=for-the-badge" />
+  <img alt="Sao Paulo Skills 2026, gold, team trainer" src="https://img.shields.io/badge/S%C3%A3o_Paulo_Skills_2026-GOLD_%7C_TEAM_TRAINER-ffd700?style=for-the-badge" />
+  <img alt="Sao Paulo Skills 2024, gold, team trainer" src="https://img.shields.io/badge/S%C3%A3o_Paulo_Skills_2024-GOLD_%7C_TEAM_TRAINER-ffd700?style=for-the-badge" />
   <br>
-  <img alt="WorldSkills Brasil 2025, bronze, team coach" src="https://img.shields.io/badge/WorldSkills_Brasil_2025-BRONZE_%7C_TEAM_COACH-cd7f32?style=for-the-badge" />
+  <img alt="WorldSkills Brasil 2025, bronze, team trainer" src="https://img.shields.io/badge/WorldSkills_Brasil_2025-BRONZE_%7C_TEAM_TRAINER-cd7f32?style=for-the-badge" />
   <img alt="Microsoft Innovative Educator Expert, 2025 to 2027" src="https://img.shields.io/badge/Microsoft_Innovative_Educator_Expert-2025--2027-0078D4?style=for-the-badge" />
 </div>
 
@@ -94,12 +94,12 @@
         </ul>
       </td>
       <td width="50%" valign="top">
-        <h4>Teaching & Coaching</h4>
+        <h4>Teaching & Training</h4>
         <ul>
-          <li><b>Professor, SENAI Technology College</b><br>Félix Guisard campus, Taubaté/SP.</li>
+          <li><b>University Professor, SENAI Technology College</b><br>Undergraduate and postgraduate programs, Félix Guisard campus, Taubaté/SP.</li>
           <li><b>Postgraduate Courses</b><br>Applied AI, Machine Learning for Automation, Research Methods.</li>
           <li><b>Undergraduate Courses</b><br>Front-End Frameworks (Vue.js), Mobile Apps (Flutter), Augmented Reality (Unity).</li>
-          <li><b>Cybersecurity Coach & Evaluator</b><br>WorldSkills, skill 54. Author of the Security Assessment Manual used by São Paulo Skills 2026 competitors.</li>
+          <li><b>Cybersecurity Trainer & Evaluator</b><br>WorldSkills, skill 54. Author of the Security Assessment Manual used by São Paulo Skills 2026 competitors.</li>
           <li><b>SENAI Dev Experience</b><br>Coordinator of the programming, cybersecurity and IoT marathon.</li>
         </ul>
       </td>
@@ -169,5 +169,5 @@
 <br>
 
 <div align="center">
-  <img alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:F27121,100:8A2387&height=30&section=footer"/>
+  <img alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:1F6FEB,100:000000&height=30&section=footer"/>
 </div>
