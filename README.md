@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=22&pause=1000&color=1F6FEB&center=true&vCenter=true&width=800&lines=University+Professor+at+SENAI+Technology+College;Cybersecurity+Trainer+%7C+Sao+Paulo+Skills+Gold+2024+%26+2026;Blockchain%2C+IIoT+%26+Data+Privacy+Researcher;Accountability+for+AI+Agents+(MCP+%2B+A2A)" alt="University professor, cybersecurity trainer and researcher" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=22&pause=1000&color=1F6FEB&center=true&vCenter=true&width=800&lines=University+Professor+at+SENAI+Technology+College;Gold+Medalist+Trainer+%7C+S%C3%A3o+Paulo+Skills+2024+%26+2026;Blockchain%2C+IIoT+%26+Data+Privacy+Researcher;Accountability+for+AI+Agents+(MCP+%2B+A2A)" alt="University professor, cybersecurity trainer and researcher" />
   </a>
 </div>
 
